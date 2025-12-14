@@ -2,6 +2,20 @@ name: data-science-handbook
 channels:
   - conda-forge
 dependencies:
-  - python=3.5
-  - pip:
-    - -r requirements.txt
+  - python=3.9
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - pillow
+  - matplotlib
+  - seaborn
+  - jupyter
+  - notebook
+  - line_profiler
+  - memory_profiler
+  - numexpr
+  - pandas-datareader
+  - netcdf4
